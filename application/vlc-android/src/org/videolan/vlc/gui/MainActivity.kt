@@ -78,6 +78,8 @@ import org.videolan.vlc.gui.helpers.Navigator
 import org.videolan.vlc.gui.helpers.UiTools
 import org.videolan.vlc.gui.helpers.UiTools.isTablet
 import org.videolan.vlc.gui.preferences.PreferencesActivity
+import org.videolan.vlc.iptv.IptvActivity
+import org.videolan.vlc.iptv.IptvManager
 import org.videolan.vlc.gui.preferences.search.PreferenceParser
 import org.videolan.vlc.gui.video.VideoGridFragment
 import org.videolan.vlc.interfaces.Filterable
@@ -203,6 +205,16 @@ class MainActivity : ContentActivity(),
             }
         }
         backPressedCallback.isEnabled = AndroidUtil.isNougatOrLater && isInMultiWindowMode
+
+        // IPTV: on every app launch refresh the M3U playlist (2s timeout, cached fallback)
+        // and open the player directly when configured.
+        if (savedInstanceState == null && IptvManager.isConfigured(this)) {
+            if (IptvManager.autoStart(this)) {
+                IptvActivity.start(this)
+            } else {
+                lifecycleScope.launch(Dispatchers.IO) { IptvManager.refresh(applicationContext) }
+            }
+        }
     }
 
 

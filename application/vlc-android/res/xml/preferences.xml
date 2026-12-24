@@ -49,6 +49,12 @@
                 android:key="metered_connection"
                 android:summary="%s"
                 android:title="@string/metered_connection"/>
+        <Preference
+                android:key="iptv"
+                android:icon="@drawable/ic_pref_video"
+                android:fragment="org.videolan.television.ui.preferences.PreferencesIptv"
+                android:summary="@string/iptv_summary"
+                android:title="@string/iptv"/>
     </PreferenceCategory>
     <PreferenceCategory android:title="@string/permissions"
             android:key="permissions_title">

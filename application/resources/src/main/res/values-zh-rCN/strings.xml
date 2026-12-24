@@ -1411,4 +1411,31 @@
     <string name="feedback_email_warning_explanation">分享反馈的最简单方式是使用 %1$s 功能。为此，请在设置中启用远程访问，按照说明操作，然后在菜单中选择 %2$s 选项。</string>
     <string name="feedback_email_warning_remote_action">打开设置</string>
     <string name="feedback_email_warning_try_anyway">仍然尝试</string>
+
+    <!-- IPTV -->
+    <string name="iptv">IPTV</string>
+    <string name="iptv_summary">设置 M3U 下载地址后观看 IPTV 直播</string>
+    <string name="iptv_settings_category">M3U 播放列表</string>
+    <string name="iptv_m3u_url_title">M3U 下载地址</string>
+    <string name="iptv_m3u_url_summary">尚未设置</string>
+    <string name="iptv_auto_start_title">打开应用时自动进入 IPTV</string>
+    <string name="iptv_auto_start_summary">每次打开应用自动更新 M3U 并播放直播</string>
+    <string name="iptv_playback_category">播放</string>
+    <string name="iptv_launch_title">打开 IPTV 并播放</string>
+    <string name="iptv_launch_summary">自动下载 M3U 并播放流媒体</string>
+    <string name="iptv_refresh_title">立即更新 M3U</string>
+    <string name="iptv_clear_cache_title">清除已缓存的 M3U</string>
+    <string name="iptv_url_required">请先设置 M3U 下载地址</string>
+    <string name="iptv_updating">正在更新 M3U 播放列表…</string>
+    <string name="iptv_updated">M3U 已更新（%1$d 个频道）</string>
+    <string name="iptv_timeout_cache">更新超时（2 秒），使用旧 M3U（%1$d 个频道）</string>
+    <string name="iptv_failed_cache">更新失败，使用旧 M3U（%1$d 个频道）</string>
+    <string name="iptv_no_playlist">没有可用的 M3U 播放列表，请检查地址和网络</string>
+    <string name="iptv_channels">频道列表</string>
+    <string name="iptv_now_playing">正在播放：%1$s</string>
+    <string name="iptv_cache_info">已缓存频道：%1$d · 更新时间：%2$s</string>
+    <string name="iptv_cache_empty">暂无缓存播放列表</string>
+    <string name="iptv_cache_cleared">已清除 M3U 缓存</string>
+    <string name="iptv_volume_up">音量 +</string>
+    <string name="iptv_volume_down">音量 −</string>
     </resources>

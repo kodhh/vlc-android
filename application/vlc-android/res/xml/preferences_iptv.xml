@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/iptv">
+
+    <PreferenceCategory android:title="@string/iptv_settings_category">
+        <EditTextPreference
+            android:defaultValue=""
+            android:dialogTitle="@string/iptv_m3u_url_title"
+            android:inputType="textUri"
+            android:key="iptv_m3u_url"
+            android:summary="@string/iptv_m3u_url_summary"
+            android:title="@string/iptv_m3u_url_title" />
+
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="iptv_auto_start"
+            android:summary="@string/iptv_auto_start_summary"
+            android:title="@string/iptv_auto_start_title"
+            app:singleLineTitle="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/iptv_playback_category">
+        <Preference
+            android:key="iptv_launch"
+            android:summary="@string/iptv_launch_summary"
+            android:title="@string/iptv_launch_title" />
+        <Preference
+            android:key="iptv_refresh"
+            android:title="@string/iptv_refresh_title" />
+        <Preference
+            android:key="iptv_clear_cache"
+            android:title="@string/iptv_clear_cache_title" />
+    </PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>

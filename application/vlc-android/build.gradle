@@ -121,6 +121,11 @@ android {
         assets.srcDirs += files("$projectDir/assets/schemas".toString())
     }
     namespace = 'org.videolan.vlc'
+    lint {
+        // AGP 9.1.1 / Kotlin 2.2.10 UAST crash in lintVitalAnalyzeRelease
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
     buildFeatures {
         renderScript = true
         aidl = true

@@ -1447,4 +1447,31 @@
     <string name="feedback_email_warning_try_anyway">Try anyway</string>
     <string name="forum_url" translatable="false">https://forum.videolan.org/viewforum.php?f=35</string>
     <string name="doc_url" translatable="false">https://docs.videolan.me/vlc-user/android/</string>
+
+    <!-- IPTV -->
+    <string name="iptv">IPTV</string>
+    <string name="iptv_summary">Configure an M3U playlist URL and watch IPTV streams</string>
+    <string name="iptv_settings_category">M3U playlist</string>
+    <string name="iptv_m3u_url_title">M3U download URL</string>
+    <string name="iptv_m3u_url_summary">Not configured</string>
+    <string name="iptv_auto_start_title">Auto-open IPTV on launch</string>
+    <string name="iptv_auto_start_summary">Refresh the M3U and play the stream when the app opens</string>
+    <string name="iptv_playback_category">Playback</string>
+    <string name="iptv_launch_title">Open IPTV</string>
+    <string name="iptv_launch_summary">Download the M3U and start playing</string>
+    <string name="iptv_refresh_title">Update M3U now</string>
+    <string name="iptv_clear_cache_title">Clear cached M3U</string>
+    <string name="iptv_url_required">Please set an M3U download URL first</string>
+    <string name="iptv_updating">Updating M3U playlist…</string>
+    <string name="iptv_updated">M3U updated (%1$d channels)</string>
+    <string name="iptv_timeout_cache">Update timed out (2s), using cached M3U (%1$d channels)</string>
+    <string name="iptv_failed_cache">Update failed, using cached M3U (%1$d channels)</string>
+    <string name="iptv_no_playlist">No M3U playlist available. Check the URL and your connection.</string>
+    <string name="iptv_channels">Channels</string>
+    <string name="iptv_now_playing">Now playing: %1$s</string>
+    <string name="iptv_cache_info">Cached channels: %1$d · Updated: %2$s</string>
+    <string name="iptv_cache_empty">No cached playlist yet</string>
+    <string name="iptv_cache_cleared">Cached M3U cleared</string>
+    <string name="iptv_volume_up">Volume +</string>
+    <string name="iptv_volume_down">Volume −</string>
 </resources>

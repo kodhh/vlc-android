@@ -121,6 +121,9 @@ class PreferencesFragment : BasePreferenceFragment(), SharedPreferences.OnShared
                 R.xml.preferences_android_auto -> loadFragment(PreferencesAndroidAuto().apply {
                     arguments = bundleOf(EXTRA_PREF_END_POINT to endPoint)
                 })
+                R.xml.preferences_iptv -> loadFragment(PreferencesIptv().apply {
+                    arguments = bundleOf(EXTRA_PREF_END_POINT to endPoint)
+                })
             }
             arguments = null
         }
@@ -179,6 +182,7 @@ class PreferencesFragment : BasePreferenceFragment(), SharedPreferences.OnShared
                 PermissionListDialog.newInstance().show(requireActivity().supportFragmentManager, "PermissionListDialog")
 
             }
+            "iptv" -> loadFragment(PreferencesIptv())
             "remote_access_category" -> loadFragment(PreferencesRemoteAccess())
             "android_auto_category" -> loadFragment(PreferencesAndroidAuto())
             PLAYBACK_HISTORY -> {

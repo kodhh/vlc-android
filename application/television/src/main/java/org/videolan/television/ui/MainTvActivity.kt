@@ -29,7 +29,9 @@ import android.view.View
 import android.widget.ProgressBar
 import androidx.core.os.bundleOf
 import androidx.lifecycle.lifecycleScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import org.videolan.medialibrary.interfaces.Medialibrary
 import org.videolan.television.R
 import org.videolan.television.ui.browser.BaseTvActivity
@@ -44,6 +46,8 @@ import org.videolan.vlc.gui.dialogs.UPDATE_DATE
 import org.videolan.vlc.gui.dialogs.UPDATE_URL
 import org.videolan.vlc.gui.dialogs.UpdateDialog
 import org.videolan.vlc.gui.helpers.hf.StoragePermissionsDelegate
+import org.videolan.vlc.iptv.IptvActivity
+import org.videolan.vlc.iptv.IptvManager
 import org.videolan.vlc.reloadLibrary
 import org.videolan.vlc.util.AutoUpdate
 import org.videolan.vlc.util.LifecycleAwareScheduler
@@ -87,6 +91,16 @@ class MainTvActivity : BaseTvActivity(), StoragePermissionsDelegate.CustomAction
                     arguments = bundleOf(UPDATE_URL to url, UPDATE_DATE to date.time)
                 }
                 updateDialog.show(supportFragmentManager, "fragment_update")
+            }
+        }
+
+        // IPTV: on every app launch in Android TV mode, refresh the M3U (2s timeout,
+        // cached fallback) and open the full-screen player directly when configured.
+        if (savedInstanceState == null && IptvManager.isConfigured(this)) {
+            if (IptvManager.autoStart(this)) {
+                IptvActivity.start(this)
+            } else {
+                lifecycleScope.launch(Dispatchers.IO) { IptvManager.refresh(applicationContext) }
             }
         }
     }

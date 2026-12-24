@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Currently focused (remote selection) channel: highlighted frame -->
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#662E4057" />
+            <stroke android:width="2dp" android:color="#FFE082" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#552E4057" />
+            <stroke android:width="2dp" android:color="#FFE082" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+    <!-- Candidate channel: normal row background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#262C36" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+</selector>
